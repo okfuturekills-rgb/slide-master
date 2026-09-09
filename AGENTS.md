@@ -85,3 +85,17 @@ Direct-PPTX routes use only their own native validation loops and preserve their
 source fonts. Pretendard applies to SVG-authoring routes. `docs/rules/` style
 rules, Markdown language consistency, and the workflow-package boundary remain
 standing repository conventions from [`CLAUDE.md`](CLAUDE.md).
+
+<!-- HERMES-INTEGRATION:START -->
+## Hermes 공용 메모리 연동
+
+이 프로젝트의 작업 루트는 C:\.Workspace\Agents\SlideMaster이며 활성 학습 메모리의 단일 기준 위치는 C:\.Workspace\Hermes_memory이다.
+
+- Codex, ChatGPT Work, 코워크, 클로드 코드의 비단순 작업 전에 C:\.Workspace\Hermes_memory\AGENTS.md, memory\USER.md, memory\MEMORY.md를 읽고 따른다.
+- 완료된 비단순 작업은 C:\.Workspace\Hermes_memory\.agents\skills\workspace-learning-loop\scripts\record-session.ps1로 기록한다.
+- 출처는 Codex:C:\.Workspace\Agents\SlideMaster, Work:C:\.Workspace\Agents\SlideMaster, Cowork:C:\.Workspace\Agents\SlideMaster, ClaudeCode:C:\.Workspace\Agents\SlideMaster 중 실제 작업 표면에 맞는 태그를 사용한다.
+- ChatGPT Work는 이 프로젝트 루트를 로컬 프로젝트의 주 폴더로 지정하고 Edit project > Add folder로 C:\.Workspace\Hermes_memory를 보조 폴더에 연결한 뒤 Work locally로 실행한다.
+- 코워크는 이 프로젝트 루트와 C:\.Workspace\Hermes_memory를 세션에 연결한다.
+- 지속 기억·후보·감사 기록·공통 절차는 Hermes 정본에만 저장하고 이 프로젝트에 별도의 활성 메모리 트리를 만들지 않는다.
+- Hermes 파일은 ChatGPT 계정·워크스페이스 내장 메모리와 자동 동기화되지 않는다.
+<!-- HERMES-INTEGRATION:END -->
