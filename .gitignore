@@ -28,3 +28,9 @@ docs/superpowers/
 # OS
 .DS_Store
 Thumbs.db
+
+# Local Codex state (contains credentials), work files and deliverables
+/.codex-local/
+/.work/
+/outputs/
+/codex-image-*.png
