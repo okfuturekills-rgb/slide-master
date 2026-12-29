@@ -93,6 +93,26 @@ of treating a root-level command list as a gate checklist.
 - `docs/rules/` — repo-wide style rules.
 - `projects/` — user project workspace.
 
+## External Reference Sources
+
+- **Biosafety / LMO domain content**: `E:\내 드라이브\MyBrain\2_위키\` is the user's curated
+  Obsidian knowledge base for biosafety-facility and LMO (유전자변형생물체) topics —
+  laws, notices, internal reports, cases, and foreign-standard comparisons, indexed
+  at `2_위키\index.md` with provenance in `2_위키\log.md`. It belongs to the separate
+  `E:\내 드라이브\MyBrain` project and is **not** auto-loaded here; this project's own
+  `topic-research` workflow only does live web search.
+- When a presentation request in this project concerns biosafety facilities, LMO,
+  or related Korean regulatory topics, treat `E:\내 드라이브\MyBrain\2_위키\` as a candidate
+  source: ask the user (or check, if the working directory allows it) whether to
+  pull facts from that wiki instead of / in addition to fresh web research, and
+  cite it as the source in `design_spec.md §I` / the research markdown's
+  `## Sources` section when used. Do not silently invent facts either way — if the
+  wiki is unavailable or unreadable from this session, fall back to
+  `topic-research.md`'s web-search path and say so.
+- This pointer is documentation only — it does not grant this project write access
+  to `E:\내 드라이브\MyBrain`, and it does not make the `mybrain-wiki` skill available here
+  (that skill activates only when the working directory is `E:\내 드라이브\MyBrain`).
+
 <!-- HERMES-INTEGRATION:START -->
 ## Hermes 공용 메모리 연동
 
